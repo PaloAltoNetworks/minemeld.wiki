@@ -5,3 +5,15 @@ XXX
 # What is MineMeld for ?
 
 XXX
+
+# Where from here ?
+
+- installing
+- architecture
+
+# How can I contribute ?
+
+- contribute guidelines
+- developer's guide
+- how to write a node
+- how to write a prototype
