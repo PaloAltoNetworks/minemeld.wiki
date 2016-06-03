@@ -1,3 +1,5 @@
+![logo](images/MM-logo.png)
+
 # What is MineMeld ?
 
 XXX
