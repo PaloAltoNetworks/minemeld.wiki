@@ -1,4 +1,4 @@
-![logo](images/MM-logo.png)
+![logo](wiki/images/MM-logo.png)
 
 # What is MineMeld ?
 
