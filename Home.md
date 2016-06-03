@@ -1,1 +1,7 @@
-Welcome to the minemeld wiki!
+# What is MineMeld ?
+
+XXX
+
+# What is MineMeld for ?
+
+XXX
