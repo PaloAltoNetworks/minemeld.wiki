@@ -8,6 +8,10 @@ XXX
 
 XXX
 
+# MineMeld versions
+
+XXX
+
 # Where from here ?
 
 - installing
@@ -19,3 +23,5 @@ XXX
 - developer's guide
 - how to write a node
 - how to write a prototype
+
+# Credits
