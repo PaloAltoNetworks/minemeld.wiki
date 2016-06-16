@@ -15,7 +15,12 @@ The Web User Interface is implemented by a set of static javascript, CSS and HTM
 
 In a typical installation, an instance of [nginx](https://nginx.org/) is used to serve the WebUI static files and to proxy the call to the MineMeld API.
 
+## Flow
 
+![WebUI Flow](images/webui-flow.png)
+
+1. The browser retrieves the WebUI static files via nginx
+1. Static files rendered on the browser connect to the MineMeld API to retrieve dynamic content
 
 # Core
 
