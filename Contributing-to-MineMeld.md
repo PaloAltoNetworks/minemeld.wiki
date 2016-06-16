@@ -202,6 +202,6 @@ XXX
 
 # Credits
 
-TWe based these on the excellent [Docker](https://github.com/docker/docker/blob/master/CONTRIBUTING.md)
+We based these on the excellent [Docker](https://github.com/docker/docker/blob/master/CONTRIBUTING.md)
 and [Combine](https://github.com/mlsecproject/combine/blob/master/CONTRIBUTING.md)
 contribution guidelines.
