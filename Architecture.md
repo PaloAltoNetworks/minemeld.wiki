@@ -2,9 +2,25 @@
 
 MineMeld has 2 main components:
 
-* the **core**, living inside on the backend
+* the **core**, living on the VM/instance
 * the **WebUI**, the Web User Interface
 
 The components communicate using the API provided by **core**.
 
 ![components](images/components.png)
+
+# WebUI
+
+The Web User Interface is implemented by a set of static javascript, CSS and HTML files. All the pages are rendered on the client side using HTML templates, via dynamic content retrieved on the fly via the MineMeld API.
+
+In a typical installation, an instance of NGINX is used to serve the WebUI static files and to proxy the call to the MineMeld API.
+
+
+
+# Core
+
+The core implements 3 services:
+
+* the **engine**, the service doing the actual work
+* the **API**, for controlling and monitoring the status of the engine from the WebUI
+* the **traced** daemon, responsible for storing the trace of the message flowing thru the engine
