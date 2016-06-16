@@ -1,5 +1,3 @@
-# Contributing to MineMeld
-
 Want to hack on MineMeld? Awesome!  We have a contributor's guide that explains
 [setting up a MineMeld development environment and the contribution
 process](XXX).
@@ -9,7 +7,7 @@ guidelines useful to experienced open source contributors. Finally, make sure
 you read our [community guidelines](#minemeld-community-guidelines) before you
 start participating.
 
-## Topics
+# Topics
 
 * [Reporting Security Issues](#reporting-security-issues)
 * [Design and Cleanup Proposals](#design-and-cleanup-proposals)
@@ -17,7 +15,7 @@ start participating.
 * [Quick Contribution Tips and Guidelines](#quick-contribution-tips-and-guidelines)
 * [Community Guidelines](#minemeld-community-guidelines)
 
-## Reporting security issues
+# Reporting security issues
 
 The MineMeld maintainers take security seriously. If you discover a security
 issue, please bring it to their attention right away!
@@ -28,7 +26,7 @@ Please **DO NOT** file a public issue, instead send your report privately to
 Security reports are greatly appreciated and we will publicly thank you for it.
 
 
-## Reporting other issues
+# Reporting other issues
 
 A great way to contribute to the project is to send a detailed report when you
 encounter an issue. We always appreciate a well-written, thorough bug report,
@@ -56,11 +54,11 @@ When sending lengthy log-files, consider posting them as a gist (https://gist.gi
 Don't forget to remove sensitive data from your logfiles before posting (you can
 replace those parts with "REDACTED").
 
-## Quick contribution tips and guidelines
+# Quick contribution tips and guidelines
 
 This section gives the experienced contributor some tips and guidelines.
 
-### Pull requests are always welcome
+## Pull requests are always welcome
 
 Not sure if that typo is worth a pull request? Found a bug and know how to fix
 it? Do it! We will appreciate it. Any significant improvement should be
@@ -70,7 +68,7 @@ We are always thrilled to receive pull requests. We do our best to process them
 quickly. If your pull request is not accepted on the first try,
 don't get discouraged!
 
-### Design and cleanup proposals
+## Design and cleanup proposals
 
 You can propose new designs for existing MineMeld features. You can also design
 entirely new features. We really appreciate contributors who want to refactor or
@@ -92,7 +90,7 @@ The only branches that will be merged directly into master are ``develop``
 Hotfixes will merge into ``master`` and ``develop``. All other development forks
 off from the ``develop`` branch and merges back into it.
 
-### Conventions
+## Conventions
 
 Fork the repository and make changes on your fork in a feature branch:
 
@@ -133,7 +131,7 @@ Please do add yourself to the `AUTHORS` file.
 
 Please see the [Coding Style](#coding-style) for further guidelines.
 
-### Merge approval
+## Merge approval
 
 MineMeld maintainers use :shipit: in comments on the code review to
 indicate acceptance.
@@ -192,13 +190,13 @@ Use your real name (sorry, no pseudonyms or anonymous contributions.)
 If you set your `user.name` and `user.email` git configs, you can sign your
 commit automatically with `git commit -s`.
 
-## MineMeld community guidelines
+# MineMeld community guidelines
 
 We want to create a vibrant community around MineMeld where people feel proud
 and happy to contribute to. To help with this we've adopted the [Contributor
 Covenant Code of Conduct](code_of_conduct.md).
 
-## Coding Style
+# Coding Style
 
 XXX
 
