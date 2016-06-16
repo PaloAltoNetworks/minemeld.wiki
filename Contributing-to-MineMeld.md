@@ -198,7 +198,7 @@ Covenant Code of Conduct](Code-of-Conduct).
 
 # Coding Style
 
-XXX
+Python code should be compliant with [Kenneth Reitz's Code Style](http://docs.python-requests.org/en/master/dev/contributing/#kenneth-reitz-s-code-style).
 
 # Credits
 
