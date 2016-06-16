@@ -7,4 +7,4 @@ MineMeld has 2 main components:
 
 The components communicate using the API provided by **core**.
 
-![MineMeld main components](wiki/images/components.png)
+![components](images/components.png)
