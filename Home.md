@@ -12,6 +12,11 @@ XXX
 
 XXX
 
+# Where from here ?
+
+- installing
+- Read about MineMeld [Architecture](Architecture)
+
 # Where is the code ?
 
 There are 2 main components of MineMeld. Each component has its own repo:
@@ -19,12 +24,7 @@ There are 2 main components of MineMeld. Each component has its own repo:
 * [minemeld-core](https://github.com/PaloAltoNetworks/minemeld-core)
 * [minemeld-webui](https://github.com/PaloAltoNetworks/minemeld-webui)
 
-The library of node prototypes are stored in [minemeld-node-prototypes](https://github.com/PaloAltoNetworks/minemeld-node-prototypes).
-
-# Where from here ?
-
-- installing
-- architecture
+The library of node prototypes is maintained in [minemeld-node-prototypes](https://github.com/PaloAltoNetworks/minemeld-node-prototypes).
 
 # How can I contribute ?
 
