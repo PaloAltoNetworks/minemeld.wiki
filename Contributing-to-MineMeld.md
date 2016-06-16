@@ -198,7 +198,8 @@ Covenant Code of Conduct](Code-of-Conduct).
 
 # Coding Style
 
-Python code should be compliant with [Kenneth Reitz's Code Style](http://docs.python-requests.org/en/master/dev/contributing/#kenneth-reitz-s-code-style).
+Python code should be compliant with [Kenneth Reitz's Code Style](http://docs.python-requests.org/en/master/dev/contributing/#kenneth-reitz-s-code-style), that is ``PEP8``
+with some concessions on line lengths.
 
 # Credits
 
