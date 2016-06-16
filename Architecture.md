@@ -24,7 +24,7 @@ In a typical installation, an instance of [nginx](https://nginx.org/) is used to
 
 ## Code
 
-The code for the WebUI is available in the minemeld-webui repo, https://github.com/PaloAltoNetworks/minemeld-webui
+The code for the WebUI is available in the ``minemeld-webui`` repo, https://github.com/PaloAltoNetworks/minemeld-webui
 
 # Core
 
@@ -53,4 +53,6 @@ The MineMeld engine stores metrics for each of its nodes in a RRD database using
 
 ![metrics flow](images/metrics.png)
 
+## Code
 
+MineMeld core code is available in the ``minemeld-core`` repo: https://github.com/PaloAltoNetworks/minemeld-core
