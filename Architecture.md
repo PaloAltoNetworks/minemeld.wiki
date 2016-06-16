@@ -34,6 +34,12 @@ The core implements 3 services:
 * the **API**, for controlling and monitoring the status of the engine from the WebUI
 * the **traced** daemon, responsible for storing the traces of the messages flowing thru the engine
 
+## Startup and monitoring
+
+The 3 services are launched at boot via [supervisord](https://supervisord.org). Supervisord takes care of monitoring the services, rotating the logs and restarting the services in case of failures.
+
+The MineMeld API offers an endpoint to control the status of the MineMeld engine via supervisord. The WebUI uses this endpoint to monitor the status of the engine and to restart the engine for commits.
+
 ## Internal communication
 
 The 3 services communicate using a simple RPC mechanism over an external message broker, RabbitMQ. Redis is used for streaming long answers and for retrieving output feeds from the engine.
