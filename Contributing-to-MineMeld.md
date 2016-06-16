@@ -78,7 +78,7 @@ Document your proposal with a GitHub issue in the appropriate repository. Please
 prefix the issue with ``Proposal:`` for new design or new features, and with
 ``Cleanup:`` for cleanup proposals.
 
-Branches
+## Branches
 
 We follow a simplified version of the popular git flow.
 
