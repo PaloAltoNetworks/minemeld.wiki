@@ -194,7 +194,7 @@ commit automatically with `git commit -s`.
 
 We want to create a vibrant community around MineMeld where people feel proud
 and happy to contribute to. To help with this we've adopted the [Contributor
-Covenant Code of Conduct](code_of_conduct.md).
+Covenant Code of Conduct](Code-of-Conduct).
 
 # Coding Style
 
