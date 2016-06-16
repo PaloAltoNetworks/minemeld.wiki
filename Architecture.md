@@ -13,7 +13,7 @@ The components communicate using the API provided by **core**.
 
 The Web User Interface is implemented by a set of static javascript, CSS and HTML files. All the pages are rendered on the client side using HTML templates, via dynamic content retrieved on the fly via the MineMeld API.
 
-In a typical installation, an instance of NGINX is used to serve the WebUI static files and to proxy the call to the MineMeld API.
+In a typical installation, an instance of [nginx](https://nginx.org/) is used to serve the WebUI static files and to proxy the call to the MineMeld API.
 
 
 
