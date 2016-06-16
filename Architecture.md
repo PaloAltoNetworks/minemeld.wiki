@@ -11,16 +11,16 @@ The components communicate using the API provided by **core**.
 
 # WebUI
 
-The Web User Interface is implemented by a set of static javascript, CSS and HTML files. All the pages are rendered on the client side using HTML templates, via dynamic content retrieved on the fly via the MineMeld API.
+The Web User Interface is implemented by a set of static javascript, CSS and HTML files. All the pages are rendered on the client using client side HTML templates. Dynamic content is retrieved on the fly using the MineMeld API.
 
-In a typical installation, an instance of [nginx](https://nginx.org/) is used to serve the WebUI static files and to proxy the call to the MineMeld API.
+In a typical installation, an instance of [nginx](https://nginx.org/) is used to serve the WebUI static files and to proxy the calls to the MineMeld API.
 
 ## Flow
 
 ![WebUI Flow](images/webui-flow.png)
 
 1. The browser retrieves the WebUI static files via nginx
-1. Static files rendered on the browser connect to the MineMeld API to retrieve dynamic content
+1. Static files rendered on the browser connect back to the MineMeld API to retrieve dynamic content
 
 ## Code
 
@@ -32,4 +32,10 @@ The core implements 3 services:
 
 * the **engine**, the service doing the actual work
 * the **API**, for controlling and monitoring the status of the engine from the WebUI
-* the **traced** daemon, responsible for storing the trace of the message flowing thru the engine
+* the **traced** daemon, responsible for storing the traces of the messages flowing thru the engine
+
+## Internal communication
+
+The 3 services communicate using a simple RPC mechanism over an external message broker, RabbitMQ. Redis is used for streaming long answers and for retrieving output feeds from the engine.
+
+![core flow](images/core-flow.png)
