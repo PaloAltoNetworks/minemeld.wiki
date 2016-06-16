@@ -28,7 +28,7 @@ The library of node prototypes is maintained in [minemeld-node-prototypes](https
 
 # How can I contribute ?
 
-- contribute guidelines (XXX TBD)
+- Read the [contribution guidelines](Contributing-to-MineMeld)
 - developer's guide (XXX TBD)
 - how to write a node (XXX TBD)
 - how to write a prototype (XXX TBD)
