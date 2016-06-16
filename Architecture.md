@@ -45,3 +45,12 @@ The MineMeld API offers an endpoint to control the status of the MineMeld engine
 The 3 services communicate using a simple RPC mechanism over an external message broker, RabbitMQ. Redis is used for streaming long answers and for retrieving output feeds from the engine.
 
 ![core flow](images/core-flow.png)
+
+
+## Metrics
+
+The MineMeld engine stores metrics for each of its nodes in a RRD database using [collectd](https://collectd.org/). The API then retrieves the data points directly from collectd and make them available to the WebUI.
+
+![metrics flow](images/metrics.png)
+
+
