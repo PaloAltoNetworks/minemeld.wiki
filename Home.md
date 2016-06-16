@@ -14,7 +14,7 @@ XXX
 
 # Where from here ?
 
-- installing
+- installing (XXX TBD)
 - Read about MineMeld [Architecture](Architecture)
 
 # Where is the code ?
@@ -28,9 +28,11 @@ The library of node prototypes is maintained in [minemeld-node-prototypes](https
 
 # How can I contribute ?
 
-- contribute guidelines
-- developer's guide
-- how to write a node
-- how to write a prototype
+- contribute guidelines (XXX TBD)
+- developer's guide (XXX TBD)
+- how to write a node (XXX TBD)
+- how to write a prototype (XXX TBD)
 
 # Credits
+
+XXX
