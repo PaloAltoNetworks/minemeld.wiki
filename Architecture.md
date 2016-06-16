@@ -22,6 +22,10 @@ In a typical installation, an instance of [nginx](https://nginx.org/) is used to
 1. The browser retrieves the WebUI static files via nginx
 1. Static files rendered on the browser connect to the MineMeld API to retrieve dynamic content
 
+## Code
+
+The code for the WebUI is available in the minemeld-webui repo, https://github.com/PaloAltoNetworks/minemeld-webui
+
 # Core
 
 The core implements 3 services:
