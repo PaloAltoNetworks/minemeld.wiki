@@ -1,6 +1,5 @@
-Want to hack on MineMeld? Awesome!  We have a contributor's guide that explains
-[setting up a MineMeld development environment and the contribution
-process](XXX).
+Want to hack on MineMeld? Awesome!  We have a developer's guide that explains
+[setting up a MineMeld development environment](Developer's-Guide).
 
 This page contains information about reporting issues as well as some tips and
 guidelines useful to experienced open source contributors. Finally, make sure
