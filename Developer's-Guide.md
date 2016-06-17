@@ -146,7 +146,8 @@ of the WebUI code while you are developing.
    $ git clone -b develop https://github.com/PaloAltoNetworks/minemeld-webui.git
    ````
 
-1. Install [npm](XXX), [bower](XXX) and [typings](XXX) components:
+1. Install [npm](https://www.npmjs.com/), [bower](https://bower.io) and
+[typings](https://github.com/typings/typings) components:
 
    ````
    $ cd minemeld-webui
@@ -168,7 +169,7 @@ of the WebUI code while you are developing.
 
 ## BAM !
 
-Congratulations ! You are now the owner of a full MineMeld development environment !
+Congratulations ! You are now the owner of a complete MineMeld development environment !
 
 # Structure of the core VM
 
