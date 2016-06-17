@@ -17,14 +17,16 @@ environments:
 
 ![2 devel environments](images/devel-schema.png)
 
-# Procedure overview
+# Procedure
+
+## Overview
 
 1. [Fork the repos](#forking-the-repos)
 1. [Build the core VM](#building-the-core-VM)
 1. [Build the WebUI](#building-the-webui)
 1. [BAM!](#bam-)
 
-# Forking the repos
+## Forking the repos
 
 As a first step you have to fork the MineMeld repositories you are interested in.
 The code of MineMeld is split over 3 repos:
@@ -38,7 +40,7 @@ The code of MineMeld is split over 3 repos:
 
 Just go to the repo webpage on GitHub and press the **Fork** button.
 
-# Building the core VM
+## Building the core VM
 
 You can easily build a MineMeld core VM launching an [Ansible](https://www.ansible.com)
 playbook on an Ubuntu 14.04 LTS Server VM.
@@ -118,7 +120,7 @@ playbook on an Ubuntu 14.04 LTS Server VM.
 
 1. Done !
 
-# Building the WebUI
+## Building the WebUI
 
 The WebUI code is compiled into a set of static files using [nodejs](https://nodejs.org).
 Instead of copying the WebUI compiled files to the VM, [gulp](https://github.com/gulpjs/gulp)
@@ -164,7 +166,51 @@ of the WebUI code while you are developing.
 
 1. Done !
 
-# BAM !
+## BAM !
 
 Congratulations ! You are now the owner of a full MineMeld development environment !
 
+# Structure of the core VM
+
+On the MineMeld core VM, the components are installed in a dedicated directory tree.
+All the directories are under the common, dedicated root directory ``/opt/minemeld``:
+
+``/opt/minemeld/engine/core``
+    this is the clone of ``minemeld-core`` repo. Code can be directly edited in
+    this directory.
+
+``/opt/minemeld/engine/current``
+    this is the virtualenv used to run supervisord and the 3 MineMeld services
+
+``/opt/minemeld/www``
+    empty in the devel environment, could contain the WebUI static files
+
+``/opt/minemeld/prototypes``
+    contains the clone of ``minemeld-node-prototypes``
+
+All the configuration files and local data are stored in a completely separated
+directory tree, ``/opt/minemeld/local``, with the following layout:
+
+``/opt/minemeld/local/config``
+    contains the MineMeld engine, MineMeld API and MineMeld log service configuration
+    files
+
+``/opt/minemeld/local/prototypes``
+    contains the libraries of locally defined prototypes
+
+``/opt/minemeld/local/library``
+    reserved for future use
+
+``/opt/minemeld/local/data``
+    contains the databases of indicators
+
+``/opt/minemeld/local/trace``
+    contains the MineMeld engine logs
+
+``/opt/minemeld/local/supervisor``
+    contains the configuration file for the *supervisord* watchdog service, responsible
+    for keeping the MineMeld engine services up and running
+
+All the transient logs of the MineMeld components are stored in a separate
+directory, called ``/opt/minemeld/log``. These logs are automatically rotated and
+purged by *supervisord*.
