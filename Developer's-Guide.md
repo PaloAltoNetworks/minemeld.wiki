@@ -41,17 +41,102 @@ Just go to the repo webpage on GitHub and press the **Fork** button.
 # Building the core VM
 
 You can easily build a MineMeld core VM launching an [Ansible](https://www.ansible.com)
-playbook on an Ubuntu 14.04 LTS VM.
+playbook on an Ubuntu 14.04 LTS Server VM.
 
-1. Create an [Ubuntu 14.04 LTS VM](http://releases.ubuntu.com/14.04/)
-1. Execute the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
-1. Start the minemeld service
-1. Done !
+1. Create an [Ubuntu 14.04 LTS Server VM](http://releases.ubuntu.com/14.04/)
+2. Install on the VM the packages needed for building the code:
+
+    $ sudo su -
+    # apt-get update && apt-get upgrade
+    # apt-get install gcc git python2.7-dev libffi-dev libssl-dev
+    # wget https://bootstrap.pypa.io/get-pip.py
+    # python get-pip.py
+    # pip install ansible
+
+3. Clone the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
+   on the VM. Login on the VM and run the following commands:
+
+    $ sudo su -
+    # git clone https://github.com/PaloAltoNetworks/minemeld-ansible.git
+
+4. If you have forked the ``minemeld-core`` or ``minemeld-node-prototypes``
+   repos, change the variables in the ``minemeld-ansible\local.yml`` file
+   to point to your forks. Example:
+
+    - name: minemeld playbook
+      hosts: 127.0.0.1
+      connection: local
+      sudo: yes
+
+    # forks under github.com/enzobearzot82
+    vars:
+      core_repo: "https://github.com/enzobearzot82/minemeld-core.git"
+      prototype_repo: "https://github.com/enzobearzot82/minemeld-node-prototypes.git"
+
+    roles:
+    - infrastructure
+    - minemeld_devel
+
+5. Execute the playbook on the VM:
+
+    $ sudo su -
+    # cd minemeld-ansible
+    # ansible-playbook -i localhost, local.yml
+
+6. Add your VM user to the ``minemeld`` group:
+
+    $ sudo usermod -a -G minemeld <your VM user>
+
+7. Start the minemeld services:
+
+    $ sudo service minemeld start
+
+8. Check if the services are running:
+
+    $ sudo -u minemeld /opt/minemeld/engine/current/bin/supervisorctl -c /opt/minemeld/local/supervisor/config/supervisord.conf status
+    minemeld-engine                  RUNNING   pid 60201, uptime 0:00:31
+    minemeld-traced                  RUNNING   pid 60202, uptime 0:00:31
+    minemeld-web                     RUNNING   pid 60203, uptime 0:00:31
+
+9. Note down the IP address of the VM, you'll need it for the WebUI
+
+10. Done !
 
 # Building the WebUI
 
-XXX
+The WebUI code is compiled into a set of static files using [nodejs](https://nodejs.org).
+Instead of copying the WebUI compiled files to the VM, [gulp](https://github.com/gulpjs/gulp)
+can spin up a simple local web server for you on the fly and automatically track the changes
+of the WebUI code while you are developing.
+
+1. Install [nodeenv](https://github.com/ekalinin/nodeenv):
+
+    $ sudo pip install nodeenv
+
+2. Create a new node virtual environment and activate it:
+
+    $ nodeenv -v -n 0.12.2 --npm=2.14.7 --prebuilt -c venv
+    $ . ./venv/bin/activate
+
+3. Clone the original ``minemeld-webui`` repo or your fork:
+
+    $ git clone -b develop https://github.com/PaloAltoNetworks/minemeld-webui.git
+
+4. Install [npm](XXX), [bower](XXX) and [typings](XXX) components:
+
+    $ cd minemeld-webui
+    $ npm install
+    $ export PATH=$(npm bin):$PATH
+    $ bower install
+    $ typings install
+
+5. Launch ``gulp`` to serve the WebUI files:
+
+    $ gulp serve --url https://<IP of the core VM>
+
+6. Login on the MineMeld WebUI using the default credentials *admin* / *minemeld*
 
 # BAM !
 
-XXX
+Congratulations ! You are now the owner of a full MineMeld development environment !
+
