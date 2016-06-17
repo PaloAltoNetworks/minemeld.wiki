@@ -43,49 +43,59 @@ Just go to the repo webpage on GitHub and press the **Fork** button.
 You can easily build a MineMeld core VM launching an [Ansible](https://www.ansible.com)
 playbook on an Ubuntu 14.04 LTS Server VM.
 
-1. Create an [Ubuntu 14.04 LTS Server VM](http://releases.ubuntu.com/14.04/)
-2. Install on the VM the packages needed for building the code:
+* Create an [Ubuntu 14.04 LTS Server VM](http://releases.ubuntu.com/14.04/)
+* Install on the VM the packages needed for building the code:
 
-    $ sudo su -
-    # apt-get update && apt-get upgrade
-    # apt-get install gcc git python2.7-dev libffi-dev libssl-dev
-    # wget https://bootstrap.pypa.io/get-pip.py
-    # python get-pip.py
-    # pip install ansible
+````
+$ sudo su -
+# apt-get update && apt-get upgrade
+# apt-get install gcc git python2.7-dev libffi-dev libssl-dev
+# wget https://bootstrap.pypa.io/get-pip.py
+# python get-pip.py
+# pip install ansible
+````
 
-3. Clone the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
+* Clone the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
    on the VM. Login on the VM and run the following commands:
 
-    $ sudo su -
-    # git clone https://github.com/PaloAltoNetworks/minemeld-ansible.git
+````
+$ sudo su -
+# git clone https://github.com/PaloAltoNetworks/minemeld-ansible.git
+````
 
-4. If you have forked the ``minemeld-core`` or ``minemeld-node-prototypes``
+* If you have forked the ``minemeld-core`` or ``minemeld-node-prototypes``
    repos, change the variables in the ``minemeld-ansible\local.yml`` file
    to point to your forks. Example:
 
-    - name: minemeld playbook
-      hosts: 127.0.0.1
-      connection: local
-      sudo: yes
+````
+- name: minemeld playbook
+  hosts: 127.0.0.1
+  connection: local
+  sudo: yes
 
-    # forks under github.com/enzobearzot82
-    vars:
-      core_repo: "https://github.com/enzobearzot82/minemeld-core.git"
-      prototype_repo: "https://github.com/enzobearzot82/minemeld-node-prototypes.git"
+# forks under github.com/enzobearzot82
+vars:
+  core_repo: "https://github.com/enzobearzot82/minemeld-core.git"
+  prototype_repo: "https://github.com/enzobearzot82/minemeld-node-prototypes.git"
 
-    roles:
-    - infrastructure
-    - minemeld_devel
+roles:
+  - infrastructure
+  - minemeld_devel
+````
 
-5. Execute the playbook on the VM:
+* Execute the playbook on the VM:
 
-    $ sudo su -
-    # cd minemeld-ansible
-    # ansible-playbook -i localhost, local.yml
+````
+$ sudo su -
+# cd minemeld-ansible
+# ansible-playbook -i localhost, local.yml
+````
 
-6. Add your VM user to the ``minemeld`` group:
+* Add your VM user to the ``minemeld`` group:
 
-    $ sudo usermod -a -G minemeld <your VM user>
+````
+$ sudo usermod -a -G minemeld <your VM user>
+````
 
 7. Start the minemeld services:
 
