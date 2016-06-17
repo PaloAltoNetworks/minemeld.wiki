@@ -43,19 +43,19 @@ Just go to the repo webpage on GitHub and press the **Fork** button.
 You can easily build a MineMeld core VM launching an [Ansible](https://www.ansible.com)
 playbook on an Ubuntu 14.04 LTS Server VM.
 
-* Create an [Ubuntu 14.04 LTS Server VM](http://releases.ubuntu.com/14.04/)
-* Install on the VM the packages needed for building the code:
+1. Create an [Ubuntu 14.04 LTS Server VM](http://releases.ubuntu.com/14.04/)
+2. Install on the VM the packages needed for building the code:
 
-````
-$ sudo su -
-# apt-get update && apt-get upgrade
-# apt-get install gcc git python2.7-dev libffi-dev libssl-dev
-# wget https://bootstrap.pypa.io/get-pip.py
-# python get-pip.py
-# pip install ansible
-````
+   ````
+   $ sudo su -
+   # apt-get update && apt-get upgrade
+   # apt-get install gcc git python2.7-dev libffi-dev libssl-dev
+   # wget https://bootstrap.pypa.io/get-pip.py
+   # python get-pip.py
+   # pip install ansible
+   ````
 
-* Clone the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
+3. Clone the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
    on the VM. Login on the VM and run the following commands:
 
 ````
