@@ -67,7 +67,7 @@ playbook on an Ubuntu 14.04 LTS Server VM.
    repos, change the variables in the ``minemeld-ansible\local.yml`` file
    to point to your forks. Example:
 
-   ````
+   ````yaml
    - name: minemeld playbook
      hosts: 127.0.0.1
      connection: local
