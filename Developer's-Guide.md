@@ -45,9 +45,6 @@ playbook on an Ubuntu 14.04 LTS VM.
 
 1. Create an [Ubuntu 14.04 LTS VM](http://releases.ubuntu.com/14.04/)
 1. Execute the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
-
-       ciao
-
 3. Start the minemeld service
 1. Done !
 
