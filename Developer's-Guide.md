@@ -44,7 +44,7 @@ You can easily build a MineMeld core VM launching an [Ansible](https://www.ansib
 playbook on an Ubuntu 14.04 LTS Server VM.
 
 1. Create an [Ubuntu 14.04 LTS Server VM](http://releases.ubuntu.com/14.04/)
-2. Install on the VM the packages needed for building the code:
+1. Install on the VM the packages needed for building the code:
 
    ````
    $ sudo su -
@@ -55,62 +55,66 @@ playbook on an Ubuntu 14.04 LTS Server VM.
    # pip install ansible
    ````
 
-3. Clone the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
+1. Clone the Ansible playbook from [minemeld-ansible repo](https://github.com/PaloAltoNetworks/minemeld-ansible)
    on the VM. Login on the VM and run the following commands:
 
-````
-$ sudo su -
-# git clone https://github.com/PaloAltoNetworks/minemeld-ansible.git
-````
+   ````
+   $ sudo su -
+   # git clone https://github.com/PaloAltoNetworks/minemeld-ansible.git
+   ````
 
-* If you have forked the ``minemeld-core`` or ``minemeld-node-prototypes``
+1. If you have forked the ``minemeld-core`` or ``minemeld-node-prototypes``
    repos, change the variables in the ``minemeld-ansible\local.yml`` file
    to point to your forks. Example:
 
-````
-- name: minemeld playbook
-  hosts: 127.0.0.1
-  connection: local
-  sudo: yes
+   ````
+   - name: minemeld playbook
+     hosts: 127.0.0.1
+     connection: local
+     sudo: yes
+   
+     # forks under github.com/enzobearzot82
+     vars:
+       core_repo: "https://github.com/enzobearzot82/minemeld-core.git"
+       prototype_repo: "https://github.com/enzobearzot82/minemeld-node-prototypes.git"
+     
+     roles:
+       - infrastructure
+       - minemeld_devel
+   ````
 
-# forks under github.com/enzobearzot82
-vars:
-  core_repo: "https://github.com/enzobearzot82/minemeld-core.git"
-  prototype_repo: "https://github.com/enzobearzot82/minemeld-node-prototypes.git"
+1. Execute the playbook on the VM:
 
-roles:
-  - infrastructure
-  - minemeld_devel
-````
+   ````
+   $ sudo su -
+   # cd minemeld-ansible
+   # ansible-playbook -i localhost, local.yml
+   ````
 
-* Execute the playbook on the VM:
+1. Add your VM user to the ``minemeld`` group:
 
-````
-$ sudo su -
-# cd minemeld-ansible
-# ansible-playbook -i localhost, local.yml
-````
+   ````
+   $ sudo usermod -a -G minemeld <your VM user>
+   ````
 
-* Add your VM user to the ``minemeld`` group:
+1. Start the minemeld services:
 
-````
-$ sudo usermod -a -G minemeld <your VM user>
-````
+   ````
+   $ sudo service minemeld start
+   ````
 
-7. Start the minemeld services:
+1. Check if the services are running:
 
-    $ sudo service minemeld start
+   ````
+   $ sudo -u minemeld /opt/minemeld/engine/current/bin/supervisorctl -c /opt/minemeld/local/supervisor/config/supervisord.conf status
+   minemeld-engine                  RUNNING   pid 60201, uptime 0:00:31
+   minemeld-traced                  RUNNING   pid 60202, uptime 0:00:31
+   minemeld-web                     RUNNING   pid 60203, uptime 0:00:31
+   ````
 
-8. Check if the services are running:
+1. Note down the IP address of the VM, you'll need it for the WebUI
 
-    $ sudo -u minemeld /opt/minemeld/engine/current/bin/supervisorctl -c /opt/minemeld/local/supervisor/config/supervisord.conf status
-    minemeld-engine                  RUNNING   pid 60201, uptime 0:00:31
-    minemeld-traced                  RUNNING   pid 60202, uptime 0:00:31
-    minemeld-web                     RUNNING   pid 60203, uptime 0:00:31
-
-9. Note down the IP address of the VM, you'll need it for the WebUI
-
-10. Done !
+1. Done !
 
 # Building the WebUI
 
