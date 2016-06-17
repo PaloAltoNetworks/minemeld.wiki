@@ -127,30 +127,42 @@ of the WebUI code while you are developing.
 
 1. Install [nodeenv](https://github.com/ekalinin/nodeenv):
 
-    $ sudo pip install nodeenv
+   ````
+   $ sudo pip install nodeenv
+   ````
 
-2. Create a new node virtual environment and activate it:
+1. Create a new node virtual environment and activate it:
 
-    $ nodeenv -v -n 0.12.2 --npm=2.14.7 --prebuilt -c venv
-    $ . ./venv/bin/activate
+   ````
+   $ nodeenv -v -n 0.12.2 --npm=2.14.7 --prebuilt -c venv
+   $ . ./venv/bin/activate
+   ````
 
-3. Clone the original ``minemeld-webui`` repo or your fork:
+1. Clone the original ``minemeld-webui`` repo or your fork:
 
-    $ git clone -b develop https://github.com/PaloAltoNetworks/minemeld-webui.git
+   ````
+   $ git clone -b develop https://github.com/PaloAltoNetworks/minemeld-webui.git
+   ````
 
-4. Install [npm](XXX), [bower](XXX) and [typings](XXX) components:
+1. Install [npm](XXX), [bower](XXX) and [typings](XXX) components:
 
-    $ cd minemeld-webui
-    $ npm install
-    $ export PATH=$(npm bin):$PATH
-    $ bower install
-    $ typings install
+   ````
+   $ cd minemeld-webui
+   $ npm install
+   $ export PATH=$(npm bin):$PATH
+   $ bower install
+   $ typings install
+   ````
 
-5. Launch ``gulp`` to serve the WebUI files:
+1. Launch ``gulp`` to serve the WebUI files:
 
-    $ gulp serve --url https://<IP of the core VM>
+   ````
+   $ gulp serve --url https://<IP of the core VM>
+   ````
 
-6. Login on the MineMeld WebUI using the default credentials *admin* / *minemeld*
+1. Login on the MineMeld WebUI using the default credentials *admin* / *minemeld*
+
+1. Done !
 
 # BAM !
 
