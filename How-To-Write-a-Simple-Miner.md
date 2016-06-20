@@ -50,7 +50,7 @@ Excerpt from the ``videos``HTML page, note the ``div`` with the
 
 * [Write the code for the new Miner](#the-node)
 * [Create a prototype for the Miner](#the-prototype)
-* [BAM!](XXX)
+* [BAM!](#bam-)
 
 # The Node
 
