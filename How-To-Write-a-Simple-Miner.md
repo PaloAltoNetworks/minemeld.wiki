@@ -85,6 +85,7 @@ from . import basepoller
 
 LOG = logging.getLogger(__name__)
 
+
 class YTExample(basepoller.BasePollerFT):
     def configure(self):
         pass
@@ -160,8 +161,8 @@ the ``_process_item`` method.
         html_soup = bs4.BeautifulSoup(r.content, "lxml")
         result = html_soup.find_all(
             'div',
+            class_='yt-lockup-video',
             attrs={
-                'class_': 'yt-lockup-video',
                 'data-context-item-id': True
             }
         )
@@ -206,8 +207,12 @@ nodes:
     inputs: []
     output: true
     config:
+      # set the channel name to EEVblog
       channel_name: EEVblog
+      # source name used in the indicators
       source_name: youtube.EEVblog
+      # age out of indicators
+      # disabled, removed when they disappear from the channel
       age_out:
         sudden_death: true
         default: null
