@@ -13,10 +13,11 @@ This is the easiest way to install MineMeld by far. Palo Alto Networks provides
 a loader to install MineMeld on an Ubuntu 14.04 LTS cloud image. If you prefer working
 on AWS or Azure, Palo Alto Networks also provides Cloudformation and ARM links
 to spin up your MineMeld instance under your AWS or Azure account. The resulting
-installations also supports automatic updates of MineMeld pacakges via a Palo
+installations also supports automatic updates of MineMeld packages via a Palo
 Alto Networks managed infrastructure.
 
-Full details, with docs and videos here: https://go.paloaltonetworks.com/minemeld
+Full details, with docs and videos are available here:
+https://go.paloaltonetworks.com/minemeld
 
 # From Source code
 
