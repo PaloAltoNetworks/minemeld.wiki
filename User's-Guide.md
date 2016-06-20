@@ -19,13 +19,13 @@ Alto Networks managed infrastructure.
 Full details, with docs and videos are available here:
 https://go.paloaltonetworks.com/minemeld
 
-# From Source code
+# From Source Code
 
 If you prefer to install MineMeld from source code, that is definitely possible
 even though there are no instructions yet. But you can use the Ansible playbook
-used to set up a development environment as a guide while we are working on the
+for the development environment as a guide while we are working on the
 complete procedure. The Ansible playbook is available
-[here](https://github.com/PaloAltoNetworks/minemeld-ansible)
+[here](https://github.com/PaloAltoNetworks/minemeld-ansible).
 
 # Getting Started
 
