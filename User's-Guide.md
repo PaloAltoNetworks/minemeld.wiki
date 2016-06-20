@@ -5,7 +5,7 @@ but slightly different results:
 * [Installing using Palo Alto Networks loader](#from-palo-alto-networks-loader)
 * [Installing from source code](#from-source-code)
 
-Once you are done with the installation, you can proceed to [using MineMeld](#getting-started).
+Once you are done with the installation, you can proceed to [use MineMeld](#getting-started).
 
 # From Palo Alto Networks loader
 
