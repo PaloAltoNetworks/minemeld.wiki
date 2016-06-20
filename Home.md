@@ -30,7 +30,7 @@ The library of node prototypes is maintained in [minemeld-node-prototypes](https
 
 - Read the [contribution guidelines](Contributing-to-MineMeld)
 - Follow the [developer's guide](Developer's-Guide) to bootstrap your development environment
-- how to write a node (XXX TBD)
+- Read [how to write a simple Miner](How-To-Write-a-Simple-Miner)
 - how to write a prototype (XXX TBD)
 
 # Credits
