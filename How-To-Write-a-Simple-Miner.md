@@ -196,7 +196,7 @@ each object.
         return [[indicator, value]]
 ````
 
-## Test
+## Test the new Miner
 
 To test the new Miner create replace the content of the file ``/opt/minemeld/local/config/committed-config.yml``
 with the following:
@@ -226,13 +226,61 @@ $ sudo service minemeld stop
 $ sudo service minemeld start
 ````
 
-If something fails check the engine logs in the
-``/opt/minemeld/log/minemeld-enging.log`` file.
+Check that all the services are running:
+
+````
+$ sudo -u minemeld /opt/minemeld/engine/current/bin/supervisorctl -c /opt/minemeld/local/supervisor/config/supervisord.conf status
+minemeld-engine                  RUNNING   pid 4526, uptime 0:05:39
+minemeld-traced                  RUNNING   pid 4527, uptime 0:05:39
+minemeld-web                     RUNNING   pid 4528, uptime 0:05:39
+````
+
+If something fails the first place to look is the engine log file,
+``/opt/minemeld/log/minemeld-enging.log``.
 
 # The prototype
 
-XXX
+Congratulations ! Your new node is up and running !
+
+To make it available to the CONFIG page on the UI you should now create a
+simple prototype for it.
+
+## Create the local prototype
+
+Create the file ``/opt/minemeld/local/prototypes/ytexample.yml`` with the
+following content:
+
+````yaml
+description: Test prototype library
+
+prototypes:
+  YTEEVblog:
+    author: Test
+    description: Miner for videos of EEVblog
+    class: minemeld.ft.ytexample.YTExample
+    config:
+      channel_name: EEVblog
+      source_name: youtube.EEVblog
+      age_out:
+        sudden_death: true
+        default: null    
+````
+
+## Test the prototype
+
+**Refresh** the UI, and then go to **CONFIG**. Click the **browse** button and
+search for the new prototype. It should be there:
+
+![prototype](images/prototype.png)
 
 # BAM !
 
-XXX
+Now you can use the prototype to instantiate the Miner from the UI:
+
+![configured prototype](images/configytexample.png)
+
+And you can also modify the prototype from the UI to support additional YouTube
+channels:
+
+![edit prototype](images/editytexample.png)
+
