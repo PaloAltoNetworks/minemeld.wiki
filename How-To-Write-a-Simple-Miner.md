@@ -29,11 +29,12 @@ the YouTube API, as suggested by Luke Amery. But it would be a bit too complex
 for this tutorial. Instead we will use the quick and dirty way suggested by
 Carlito:
 
-1. Retrieve the page https://www.youtube.com/user/<username>/videos
+1. Retrieve the page ``https://www.youtube.com/user/<channel_name>/videos``
 2. Extract all the ``data-context-item`` attributes values inside the page
-3. Generate a URL for each of them with the format www.youtube.com/watch?v=<item>
+3. Generate a URL for each of them with the format ``www.youtube.com/watch?v=<item>``
 
-Excerpt from the HTML page, note the ``div`` with the ``data-context-item-id`` attribute:
+Excerpt from the ``videos``HTML page, note the ``div`` with the
+``data-context-item-id`` attribute:
 
 ````html
 [...]
@@ -53,7 +54,7 @@ Excerpt from the HTML page, note the ``div`` with the ``data-context-item-id`` a
 
 # The Node
 
-Let's with writing the code for the new Miner.
+Let's start with writing the code for the new Miner.
 
 The new Miner should be able to:
 
@@ -61,7 +62,7 @@ The new Miner should be able to:
 2. Periodically poll the URL of the channel
 3. Extract videos IDs from the result
 4. Create an indicator of type URL for each video
-5. Generate an **UPDATE** message for new video
+5. Generate an **UPDATE** message for new videos
 6. Generate a **WITHDRAW** message for removed videos
 7. Answer to RPC requests coming from *master* and *API*
 
@@ -69,7 +70,7 @@ The new Miner should be able to:
 
 To make our life a bit easier, logic for 5, 6, 7 and most of 1 and 2 is already
 implemented in ``minemeld.ft.basepoller.BasePollerFT`` - this is the superclass
-used by most of the Miners based on a polling mechanism.
+used by most of the polling Miners.
 
 Create a file in ``/opt/minemeld/engine/core/minemeld/ft`` directory, and call it
 ``ytexample.py``. Copy & paste the following code into it:
