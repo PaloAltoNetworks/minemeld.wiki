@@ -14,7 +14,7 @@ XXX
 
 # Where from here ?
 
-- installing (XXX TBD)
+- [Install and Use MineMeld](User's-Guide)
 - Read about MineMeld [Architecture](Architecture)
 
 # Where is the code ?
