@@ -236,7 +236,7 @@ minemeld-web                     RUNNING   pid 4528, uptime 0:05:39
 ````
 
 If something fails the first place to look is the engine log file,
-``/opt/minemeld/log/minemeld-enging.log``.
+``/opt/minemeld/log/minemeld-engine.log``.
 
 # The prototype
 
