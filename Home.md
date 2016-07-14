@@ -11,10 +11,6 @@ MineMeld is a tool to manipulate list of indicators and transform/aggregate them
 - Mine Office 365 IP addresses provided by Microsoft and dynamically create an EDL list out of them for usage in a Palo Alto Networks security policy to further restrict trafic
 - Aggregate CERTs and ISACs Threat Intelligence feeds, removing duplicates, expiring entries and consolidating attack directions and confidence levels then make this list available for enforcement by third party tools
 
-# MineMeld versions
-
-XXX
-
 # Where from here?
 
 - [Install and Use MineMeld](User's-Guide)
