@@ -4,6 +4,8 @@
 
 An extensible Threat Intelligence processing framework brought to you by Palo Alto Networks.
 
+![screenshot](wiki/images/mm-sshot.png)
+
 # What is MineMeld for?
 
 MineMeld is a tool to manipulate list of indicators and transform/aggregate them for consumption by third party enforcement infrastructure. MineMeld has many use-cases and can easily be extended to fulfill many more. Here are a few examples:
