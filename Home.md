@@ -2,7 +2,7 @@
 
 # What is MineMeld?
 
-An extensible Threat Intelligence processing framework. 
+An extensible Threat Intelligence processing framework brought to you by Palo Alto Networks.
 
 # What is MineMeld for?
 
