@@ -31,7 +31,3 @@ The library of node prototypes is maintained in [minemeld-node-prototypes](https
 - Read the [contribution guidelines](Contributing-to-MineMeld)
 - Follow the [developer's guide](Developer's-Guide) to bootstrap your development environment
 - Read [how to write a simple Miner](How-To-Write-a-Simple-Miner)
-
-# Related work
-
-If you are looking for a nice introduction to the idea behind Threat Intelligence indicators check this great presentation from [Kyle Maxwell and Alex Pinto](https://www.youtube.com/watch?v=uMJSOYA9xoM) 
