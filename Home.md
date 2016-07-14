@@ -34,4 +34,4 @@ The library of node prototypes is maintained in [minemeld-node-prototypes](https
 
 # Related work
 
-There lots of nice OS projects around Threat Intelligence, please make sure of checking [the awesome threat intelligence list](https://github.com/hslatman/awesome-threat-intelligence). And if you want a nice introduction to Threat Intelligence indicators check this great presentation from [Kyle Maxwell and Alex Pinto](https://www.youtube.com/watch?v=uMJSOYA9xoM) 
+If you are looking for a nice introduction to the idea behind Threat Intelligence indicators check this great presentation from [Kyle Maxwell and Alex Pinto](https://www.youtube.com/watch?v=uMJSOYA9xoM) 
