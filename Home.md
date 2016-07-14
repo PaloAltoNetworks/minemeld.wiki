@@ -10,6 +10,7 @@ MineMeld is a tool to manipulate list of indicators and transform/aggregate them
 - Connect to the Spamhaus DROP feed and transform it for enforcement by Palo Alto Networks EDL (External Dynamic List) objects
 - Mine Office 365 IP addresses provided by Microsoft and dynamically create an EDL list out of them for usage in a Palo Alto Networks security policy to further restrict trafic
 - Aggregate CERTs and ISACs Threat Intelligence feeds, removing duplicates, expiring entries and consolidating attack directions and confidence levels then make this list available for enforcement by third party tools
+- Extract indicators from syslog messages and aggregate them with indicators coming from 3rd party sources
 
 # Where from here?
 
@@ -31,6 +32,6 @@ The library of node prototypes is maintained in [minemeld-node-prototypes](https
 - Follow the [developer's guide](Developer's-Guide) to bootstrap your development environment
 - Read [how to write a simple Miner](How-To-Write-a-Simple-Miner)
 
-# Credits
+# Related work
 
-XXX
+There lots of nice OS projects around Threat Intelligence, please make sure of checking [the awesome threat intelligence list](https://github.com/hslatman/awesome-threat-intelligence). And if you want a nice introduction to Threat Intelligence indicators check this great presentation from [Kyle Maxwell and Alex Pinto](https://www.youtube.com/watch?v=uMJSOYA9xoM) 
