@@ -33,3 +33,7 @@ The library of node prototypes is maintained in [minemeld-node-prototypes](https
 - Read the [contribution guidelines](Contributing-to-MineMeld)
 - Follow the [developer's guide](Developer's-Guide) to bootstrap your development environment
 - Read [how to write a simple Miner](How-To-Write-a-Simple-Miner)
+
+# Additional material
+
+Check the recordings of the Palo Alto Networks Ignite 2016 [plenary session](https://www.youtube.com/watch?v=29NM5uK3iPA) to know more about MineMeld. If you are looking for some introductory videos about Threat Intelligence you can check the videos of Palo Alto Networks Unit42 Ignite sessions ([1](https://www.youtube.com/watch?v=JiEyLO_dV8o), [2](https://www.youtube.com/watch?v=2IFs5Dqy-uw)). If instead you are looking for a good introduction to Threat Indicators, check this great video from [Kyle Maxwell and Alex Pinto](https://www.youtube.com/watch?v=uMJSOYA9xoM).
