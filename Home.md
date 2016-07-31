@@ -14,6 +14,8 @@ MineMeld is a community supported tool to manipulate list of indicators and tran
 - Aggregate CERTs and ISACs Threat Intelligence feeds, removing duplicates, expiring entries and consolidating attack directions and confidence levels then make this list available for enforcement by third party tools
 - Extract indicators from syslog messages and aggregate them with indicators coming from 3rd party sources
 
+Check this [page](List-of-Supported-Nodes) for a brief list of currently supported nodes/feeds.
+
 # Where from here?
 
 - [Install and Use MineMeld](User's-Guide)
