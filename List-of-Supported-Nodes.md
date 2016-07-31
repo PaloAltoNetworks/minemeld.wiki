@@ -8,7 +8,7 @@ This is a list of prototypes currently included in the default MineMeld library.
 - Emerging Threats Open rulesets
 - badips.com
 - Binary Defense Systems Artillery
-- www.blocklist.de
+- blocklist.de
 - BruteForceBlocker
 - hailataxii.com
 - Malware Domain List
@@ -25,6 +25,7 @@ This is a list of prototypes currently included in the default MineMeld library.
 - Palo Alto Networks AutoFocus
 - Proofpoint ET Intelligence
 - Recorded Future
+- Soltra
 - Spamhaus Project
 - The Media Trust
 
