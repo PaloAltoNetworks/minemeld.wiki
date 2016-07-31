@@ -39,7 +39,7 @@ This is a list of prototypes currently included in the default MineMeld library.
 - Microsoft Azure Public IPs
 - Google NetBlocks
 - Google GCE NetBlocks
-- Microsoft Office365
+- Microsoft Office365 IPs and URLs
 
 ## Various
 
