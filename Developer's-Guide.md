@@ -92,7 +92,7 @@ playbook on an Ubuntu 14.04 LTS Server VM.
    ````
    $ sudo su -
    # cd minemeld-ansible
-   # ansible-playbook -i localhost, local.yml
+   # ansible-playbook -i 127.0.0.1, local.yml
    ````
 
 1. Add your VM user to the ``minemeld`` group:
