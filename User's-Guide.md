@@ -17,7 +17,7 @@ installations also supports automatic updates of MineMeld packages via a Palo
 Alto Networks managed infrastructure.
 
 Full details, with docs and videos are available here:
-https://go.paloaltonetworks.com/minemeld
+http://go.paloaltonetworks.com/minemeld
 
 # From Source Code
 
