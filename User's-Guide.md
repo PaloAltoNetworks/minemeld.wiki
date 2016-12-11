@@ -32,4 +32,4 @@ complete procedure. The Ansible playbook is available
 You can find docs, articles and videos about using MineMeld on the Palo Alto
 Networks Live Community under the MineMeld section:
 
-[https://go.paloaltonetworks.com/minemeld](https://go.paloaltonetworks.com/minemeld)
+[http://go.paloaltonetworks.com/minemeld](http://go.paloaltonetworks.com/minemeld)
