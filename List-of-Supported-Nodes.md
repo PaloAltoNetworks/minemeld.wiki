@@ -4,6 +4,8 @@ This is a list of prototypes currently included in the default MineMeld library.
 
 ## OSINT
 
+- AlienVault Reputation
+- Bambenekconsulting
 - DShield
 - Emerging Threats Open rulesets
 - badips.com
@@ -18,16 +20,20 @@ This is a list of prototypes currently included in the default MineMeld library.
 - sslbl.abuse.ch
 - Virbl
 - ZeuS Tracker
+- Feodo Tracker
 
 ## Commercial
 
 - Anomali
 - Palo Alto Networks AutoFocus
+- PhishMe
 - Proofpoint ET Intelligence
 - Recorded Future
 - Soltra
 - Spamhaus Project
 - The Media Trust
+- ThreatQ
+- Virustotal Private API
 
 ## Organizations
 
@@ -41,10 +47,16 @@ This is a list of prototypes currently included in the default MineMeld library.
 - Google GCE NetBlocks
 - Microsoft Office365 IPs and URLs
 
+## Threat Intelligence Platforms
+
+- CIF
+
 ## Various
 
 - Tor Exit Nodes
 - PAN-OS Syslog messages
+- Cisco ISE
+- Youtube Channel (as external extension)
 
 # Processors
 
@@ -61,3 +73,4 @@ This is a list of prototypes currently included in the default MineMeld library.
 - PAN-OS EDL
 - PAN-OS DAG API
 - Elastic Logstash
+- Arcsight CEF (as external extension)
