@@ -22,7 +22,9 @@ http://go.paloaltonetworks.com/minemeld
 # From Source Code
 
 If you prefer to install MineMeld from source code you can use the Ansible playbook
-available [here](https://github.com/PaloAltoNetworks/minemeld-ansible).
+available here:
+
+[https://github.com/PaloAltoNetworks/minemeld-ansible](https://github.com/PaloAltoNetworks/minemeld-ansible)
 
 # Getting Started
 
