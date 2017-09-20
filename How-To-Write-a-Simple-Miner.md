@@ -16,7 +16,7 @@ Before starting to code, make sure you have read about:
 
 * [MineMeld Architecture](Architecture)
 * [MineMeld Contribution guidelines](Contributing-to-MineMeld)
-* [MineMeld Engine Architecture](https://github.com/PaloAltoNetworks/minemeld-core/docs/architecture.rst)
+* [MineMeld Engine Architecture](https://github.com/PaloAltoNetworks/minemeld-core/blob/master/docs/architecture.rst)
 * [MineMeld launcher](https://github.com/PaloAltoNetworks/minemeld-core/docs/scripts.rst)
 
 After all that reading, spin up a full MineMeld devel environment following the
