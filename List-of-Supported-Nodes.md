@@ -34,6 +34,7 @@ This is a list of prototypes currently included in the default MineMeld library.
 - The Media Trust
 - ThreatQ
 - Virustotal Private API
+- Libraesva
 
 ## Organizations
 
