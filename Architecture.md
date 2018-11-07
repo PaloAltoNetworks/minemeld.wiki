@@ -36,7 +36,7 @@ The core implements 3 services:
 
 ## Startup and monitoring
 
-The 3 services are launched at boot via [supervisord](https://supervisord.org). Supervisord takes care of monitoring the services, rotating the logs and restarting the services in case of failures.
+The 3 services are launched at boot via [supervisord](http://supervisord.org). Supervisord takes care of monitoring the services, rotating the logs and restarting the services in case of failures.
 
 The MineMeld API offers an endpoint to control the status of the MineMeld engine via supervisord. The WebUI uses this endpoint to monitor the status of the engine and to restart the engine for applying new configurations.
 
